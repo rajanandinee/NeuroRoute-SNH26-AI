@@ -1,0 +1,26 @@
+[
+  {"cat": "easy", "q": "What is the capital of Japan?", "a": ["tokyo"]},
+  {"cat": "easy", "q": "What is the chemical symbol for gold?", "a": ["au"]},
+  {"cat": "easy", "q": "How many days are there in a leap year?", "a": [366]},
+  {"cat": "easy", "q": "Who wrote the play Romeo and Juliet?", "a": ["shakespeare"]},
+  {"cat": "easy", "q": "Which is the largest planet in our solar system?", "a": ["jupiter"]},
+  {"cat": "easy", "q": "At what temperature in Celsius does water boil at sea level?", "a": [100]},
+  {"cat": "easy", "q": "What is the opposite of the word 'ancient'?", "a": ["modern", "new"]},
+  {"cat": "easy", "q": "What language is primarily spoken in Brazil?", "a": ["portuguese"]},
+
+  {"cat": "doc", "q": "Who founded Nimbus Labs?", "a": ["asha rao"]},
+  {"cat": "doc", "q": "Where is the Nimbus data center located?", "a": ["hyderabad"]},
+  {"cat": "doc", "q": "For how many days does Cirrus retain logs on the Pro plan?", "a": [180]},
+  {"cat": "doc", "q": "What is the name of the Nimbus mascot?", "a": ["ollie"]},
+  {"cat": "doc", "q": "What is the refund window for Cirrus subscriptions, in days?", "a": [14]},
+  {"cat": "doc", "q": "What is the user limit of the Cirrus Starter plan?", "a": [5]},
+
+  {"cat": "hard", "q": "A shop sells pens at 12 rupees each. Riya buys 7 pens and pays with a 100 rupee note. How much change does she get?", "a": [16]},
+  {"cat": "hard", "q": "A train travels at 60 km/h for 2.5 hours, then at 80 km/h for 1.5 hours. What total distance does it cover in km?", "a": [270]},
+  {"cat": "hard", "q": "If 3 workers build a wall in 12 days, how many days will 9 workers take at the same rate?", "a": [4]},
+  {"cat": "hard", "q": "A tank holds 240 liters. 25% is used in the morning and then 30 liters in the afternoon. How many liters are left?", "a": [150]},
+  {"cat": "hard", "q": "What is the average of the numbers 12, 18, 25 and 45?", "a": [25]},
+  {"cat": "hard", "q": "A book has 360 pages. Sara reads 45 pages a day for 5 days. How many pages remain?", "a": [135]},
+  {"cat": "hard", "q": "A price of 800 rupees increases by 20% and then decreases by 10%. What is the final price?", "a": [864]},
+  {"cat": "hard", "q": "What is the sum of the first 20 positive integers?", "a": [210]}
+]

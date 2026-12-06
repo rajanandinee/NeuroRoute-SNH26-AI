@@ -1,0 +1,10 @@
+Nimbus Labs was founded in 2019 in Pune by Asha Rao and Vikram Sethi.
+The flagship product of Nimbus Labs is Cirrus, a log analytics platform.
+Cirrus Pro costs 4,500 rupees per user per month.
+Nimbus support hours are 9 AM to 6 PM IST, Monday to Saturday.
+The Nimbus data center is located in Hyderabad.
+Cirrus retains logs for 45 days on the Starter plan and 180 days on the Pro plan.
+Nimbus Labs has 120 employees as of January 2026.
+The refund window for Cirrus subscriptions is 14 days from purchase.
+The Nimbus mascot is a blue otter named Ollie.
+The Cirrus Starter plan is limited to 5 users.

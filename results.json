@@ -1,0 +1,581 @@
+{
+  "summary": {
+    "fixed": {
+      "accuracy": 100.0,
+      "total_cost": 38.76,
+      "avg_latency": 0.82
+    },
+    "router": {
+      "accuracy": 100.0,
+      "total_cost": 17.08,
+      "avg_latency": 1.6
+    },
+    "savings": {
+      "cost_pct": 55.9,
+      "latency_pct": -95.1
+    },
+    "routes": {
+      "small": 5,
+      "small\u2192large": 3,
+      "rag": 5,
+      "rag\u2192large": 1,
+      "tool": 8
+    },
+    "escalation_rate_pct": 18.2,
+    "accuracy_small_not_escalated": 100.0,
+    "accuracy_escalated": 100.0,
+    "budget_guard_hits": 0,
+    "by_category": {
+      "doc": {
+        "fixed": 100.0,
+        "router": 100.0
+      },
+      "easy": {
+        "fixed": 100.0,
+        "router": 100.0
+      },
+      "hard": {
+        "fixed": 100.0,
+        "router": 100.0
+      }
+    },
+    "setup": {
+      "backend": "groq",
+      "models": {
+        "small": "openai/gpt-oss-20b",
+        "large": "openai/gpt-oss-120b"
+      },
+      "n_questions": 22
+    }
+  },
+  "rows": [
+    {
+      "cat": "easy",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.616,
+      "latency": 1.11,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What is the capital of Japan?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.354,
+      "latency": 1.6,
+      "route": "small",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "What is the capital of Japan?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.616,
+      "latency": 0.71,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What is the chemical symbol for gold?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "router",
+      "ok": true,
+      "cost": 1.186,
+      "latency": 2.25,
+      "route": "small\u2192large",
+      "conf": 0.25,
+      "escalated": true,
+      "q": "What is the chemical symbol for gold?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.61,
+      "latency": 0.94,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "How many days are there in a leap year?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.392,
+      "latency": 1.4,
+      "route": "small",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "How many days are there in a leap year?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.616,
+      "latency": 0.8,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "Who wrote the play Romeo and Juliet?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.373,
+      "latency": 1.45,
+      "route": "small",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "Who wrote the play Romeo and Juliet?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.55,
+      "latency": 0.96,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "Which is the largest planet in our solar system?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "router",
+      "ok": true,
+      "cost": 1.228,
+      "latency": 2.16,
+      "route": "small\u2192large",
+      "conf": 0.43,
+      "escalated": true,
+      "q": "Which is the largest planet in our solar system?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.652,
+      "latency": 0.85,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "At what temperature in Celsius does water boil at sea level?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.402,
+      "latency": 1.37,
+      "route": "small",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "At what temperature in Celsius does water boil at sea level?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.694,
+      "latency": 0.81,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What is the opposite of the word 'ancient'?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.429,
+      "latency": 1.42,
+      "route": "small",
+      "conf": 0.83,
+      "escalated": false,
+      "q": "What is the opposite of the word 'ancient'?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.604,
+      "latency": 0.96,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What language is primarily spoken in Brazil?",
+      "budget_hit": false
+    },
+    {
+      "cat": "easy",
+      "mode": "router",
+      "ok": true,
+      "cost": 1.185,
+      "latency": 2.63,
+      "route": "small\u2192large",
+      "conf": 0.14,
+      "escalated": true,
+      "q": "What language is primarily spoken in Brazil?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.592,
+      "latency": 0.81,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "Who founded Nimbus Labs?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.974,
+      "latency": 1.55,
+      "route": "rag",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "Who founded Nimbus Labs?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.556,
+      "latency": 0.58,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "Where is the Nimbus data center located?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.954,
+      "latency": 1.5,
+      "route": "rag",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "Where is the Nimbus data center located?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.652,
+      "latency": 0.97,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "For how many days does Cirrus retain logs on the Pro plan?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.995,
+      "latency": 1.43,
+      "route": "rag",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "For how many days does Cirrus retain logs on the Pro plan?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.544,
+      "latency": 0.5,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What is the name of the Nimbus mascot?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "router",
+      "ok": true,
+      "cost": 1.994,
+      "latency": 1.89,
+      "route": "rag\u2192large",
+      "conf": 0.75,
+      "escalated": true,
+      "q": "What is the name of the Nimbus mascot?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.658,
+      "latency": 0.64,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What is the refund window for Cirrus subscriptions, in days?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.981,
+      "latency": 1.31,
+      "route": "rag",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "What is the refund window for Cirrus subscriptions, in days?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.64,
+      "latency": 0.53,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What is the user limit of the Cirrus Starter plan?",
+      "budget_hit": false
+    },
+    {
+      "cat": "doc",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.998,
+      "latency": 1.43,
+      "route": "rag",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "What is the user limit of the Cirrus Starter plan?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.952,
+      "latency": 0.85,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "A shop sells pens at 12 rupees each. Riya buys 7 pens and pays with a 100 rupee note. How much change does she get?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.557,
+      "latency": 1.62,
+      "route": "tool",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "A shop sells pens at 12 rupees each. Riya buys 7 pens and pays with a 100 rupee note. How much change does she get?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 2.3,
+      "latency": 1.11,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "A train travels at 60 km/h for 2.5 hours, then at 80 km/h for 1.5 hours. What total distance does it cover in km?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.581,
+      "latency": 1.48,
+      "route": "tool",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "A train travels at 60 km/h for 2.5 hours, then at 80 km/h for 1.5 hours. What total distance does it cover in km?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 2.078,
+      "latency": 0.9,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "If 3 workers build a wall in 12 days, how many days will 9 workers take at the same rate?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.598,
+      "latency": 1.39,
+      "route": "tool",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "If 3 workers build a wall in 12 days, how many days will 9 workers take at the same rate?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 2.216,
+      "latency": 0.73,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "A tank holds 240 liters. 25% is used in the morning and then 30 liters in the afternoon. How many liters are left?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.689,
+      "latency": 1.49,
+      "route": "tool",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "A tank holds 240 liters. 25% is used in the morning and then 30 liters in the afternoon. How many liters are left?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.88,
+      "latency": 0.95,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What is the average of the numbers 12, 18, 25 and 45?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.536,
+      "latency": 1.38,
+      "route": "tool",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "What is the average of the numbers 12, 18, 25 and 45?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.928,
+      "latency": 0.87,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "A book has 360 pages. Sara reads 45 pages a day for 5 days. How many pages remain?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.562,
+      "latency": 1.57,
+      "route": "tool",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "A book has 360 pages. Sara reads 45 pages a day for 5 days. How many pages remain?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 2.078,
+      "latency": 0.82,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "A price of 800 rupees increases by 20% and then decreases by 10%. What is the final price?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.577,
+      "latency": 1.52,
+      "route": "tool",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "A price of 800 rupees increases by 20% and then decreases by 10%. What is the final price?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "fixed",
+      "ok": true,
+      "cost": 1.73,
+      "latency": 0.72,
+      "route": "retrieval\u2192large",
+      "conf": null,
+      "escalated": false,
+      "q": "What is the sum of the first 20 positive integers?",
+      "budget_hit": false
+    },
+    {
+      "cat": "hard",
+      "mode": "router",
+      "ok": true,
+      "cost": 0.531,
+      "latency": 1.36,
+      "route": "tool",
+      "conf": 1.0,
+      "escalated": false,
+      "q": "What is the sum of the first 20 positive integers?",
+      "budget_hit": false
+    }
+  ]
+}
